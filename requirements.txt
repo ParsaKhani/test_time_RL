@@ -1,0 +1,10 @@
+torch==2.5.1
+transformers>=5.0  # experiments used 5.10.0.dev0
+peft==0.18.0
+qwen-vl-utils==0.0.14
+datasets
+huggingface_hub
+pyarrow
+pillow
+numpy<2
+timm

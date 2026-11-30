@@ -1,0 +1,7 @@
+__pycache__/
+data/
+checkpoints/
+runs/
+results/
+*.safetensors
+.DS_Store
